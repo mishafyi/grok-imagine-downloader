@@ -1,0 +1,41 @@
+# Changelog
+
+What's new in each published version of [Grok Imagine Downloader](README.md), newest first.
+
+## 0.8.0
+
+On Edge since December 23, 2026. In review at the Chrome Web Store.
+
+- One button starts everything: Save my Grok library.
+- Your pictures arrive first; prompts and chats follow alongside.
+- Everything you save gets its prompt in the same sync, not 300 at a time.
+- If you're signed out of Grok, the sync goes on by itself after you sign in.
+- If your folder was moved or its drive is unplugged, it says so and lets you choose it again.
+- The icon shows how many new creations aren't saved yet.
+- Pro's extras are free to try for 3 days.
+
+## 0.7.1
+
+On Chrome since December 21, 2026.
+
+- After an update, a card says what's new.
+- A first sync says that your first files are on the way.
+
+## 0.7.0
+
+December 21, 2026.
+
+- Grok's dark look, and plain words on every screen.
+- 13 languages.
+- Find any chat again: search every saved chat by title or text.
+- Open your gallery offline: `index.html` in your folder, no extension needed.
+- Every prompt in one place: `prompts.csv` and `prompts.md` in your folder.
+- Your browser asks for access to Grok once, at your first sync.
+- Pro saves as you create, syncs on a schedule, keeps collections and exports a ZIP.
+
+## 0.5.0
+
+December 19, 2026.
+
+- Your chats are saved too, as Markdown and JSON.
+- Pro is one payment of $4.99.
