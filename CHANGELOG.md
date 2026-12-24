@@ -4,7 +4,7 @@ What's new in each published version of [Grok Imagine Downloader](README.md), ne
 
 ## 0.8.1
 
-On Edge since December 23, 2026. In review at the Chrome Web Store.
+On Edge since December 23, 2026, and on Chrome since December 24.
 
 - Brave blocks access to folders until you allow it: the extension now says so and shows you how.
 - In Brave, earlier versions saved files inside the browser instead of in a folder on your computer. They now move to the folder you choose, and nothing is downloaded twice.
