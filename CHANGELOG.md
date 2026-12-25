@@ -2,6 +2,12 @@
 
 What's new in each published version of [Grok Imagine Downloader](README.md), newest first.
 
+## 0.9.1
+
+On Chrome since December 24, 2026.
+
+- Save several Grok accounts, free: add them at the top left. Each gets its own folder, gallery and chats.
+
 ## 0.9.0
 
 On Chrome since December 24, 2026.
