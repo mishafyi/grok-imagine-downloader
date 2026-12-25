@@ -63,10 +63,10 @@ Grok Archive/
 | Images and videos | 1,000 a day | No daily limit |
 | Chats | 100 a day | No daily limit |
 | HD, prompts, gallery and search | Yes | Yes |
-| Automatic sync | 3-day trial | Yes |
-| Collections and ZIP export | 3-day trial | Yes |
+| Automatic sync | No | Yes |
+| Collections and ZIP export | No | Yes |
 | Several Grok accounts, each with its own folder, gallery and chats | Yes | Yes |
-| Price | $0 | $4.99, once |
+| Price | $0 | $9.99, once |
 
 If you have more than Free saves in a day, run it again tomorrow: it goes on with the next ones. The day resets at 00:00 UTC.
 

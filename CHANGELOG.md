@@ -2,6 +2,12 @@
 
 What's new in each published version of [Grok Imagine Downloader](README.md), newest first.
 
+## 0.9.2
+
+On Chrome since December 25, 2026.
+
+- Pro now costs $9.99, still paid once. The 3-day trial is gone.
+
 ## 0.9.1
 
 On Chrome since December 24, 2026.
@@ -24,7 +30,7 @@ On Chrome since December 24, 2026.
 
 ## 0.8.2
 
-On Chrome since December 24, 2026. In review at Edge.
+On Chrome since December 24, 2026.
 
 - While a sync runs, a card tells you when today's free items are used up and how many are waiting.
 - After the free limit resets, the extension says so and asks you to sync again.
