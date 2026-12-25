@@ -2,6 +2,13 @@
 
 What's new in each published version of [Grok Imagine Downloader](README.md), newest first.
 
+## 0.9.0
+
+On Chrome since December 24, 2026.
+
+- Several Grok accounts: each one gets its own folder, gallery and chats, so two accounts never mix. One account is free; more are part of Pro.
+- A menu at the top shows which account is open and lets you switch.
+
 ## 0.8.4
 
 On Chrome since December 24, 2026.

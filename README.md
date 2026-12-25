@@ -65,6 +65,7 @@ Grok Archive/
 | HD, prompts, gallery and search | Yes | Yes |
 | Automatic sync | 3-day trial | Yes |
 | Collections and ZIP export | 3-day trial | Yes |
+| Several Grok accounts, each with its own folder, gallery and chats | 3-day trial | Yes |
 | Price | $0 | $4.99, once |
 
 If you have more than Free saves in a day, run it again tomorrow: it goes on with the next ones. The day resets at 00:00 UTC.
