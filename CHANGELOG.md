@@ -2,6 +2,13 @@
 
 What's new in each published version of [Grok Imagine Downloader](README.md), newest first.
 
+## 0.8.4
+
+On Chrome since December 24, 2026.
+
+- When your free limit has reset, a card says so and has a Continue sync button. Before that, the button counts down.
+- The free day follows Grok's clock, not your computer's.
+
 ## 0.8.2
 
 On Chrome since December 24, 2026. In review at Edge.

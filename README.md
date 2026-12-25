@@ -52,7 +52,6 @@ Grok Archive/
 ├── videos/       your videos
 ├── images/       images, last frames and source images
 ├── chats/        your Grok chats
-├── index.html    a gallery that works offline
 ├── prompts.csv   every prompt, for a spreadsheet
 └── prompts.md    every prompt, to read
 ```
