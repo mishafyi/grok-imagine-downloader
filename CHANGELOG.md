@@ -2,6 +2,14 @@
 
 What's new in each published version of [Grok Imagine Downloader](README.md), newest first.
 
+## 0.9.4
+
+On Chrome since December 25, 2026.
+
+- Add another Grok account, and its folder is made next to your first one and named after its email, such as Grok Archive (alex@example.com).
+- The offer to save it comes as soon as you're back from signing in.
+- A new icon, and white or black buttons instead of purple ones.
+
 ## 0.9.3
 
 On Chrome since December 25, 2026.

@@ -46,7 +46,7 @@ one download with everything in your account.
 ## Where the files go
 
 Into a Grok Archive folder in the place you chose. Nothing is uploaded: the files go straight from Grok to your computer. You can
-rename the folder, and the extension finds it again.
+rename the folder, and the extension finds it again. A second account gets a folder next to it, named after its email.
 
 ```text
 Grok Archive/
