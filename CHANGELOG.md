@@ -12,7 +12,7 @@ On Chrome since December 25, 2026.
 
 ## 0.9.3
 
-On Chrome since December 25, 2026.
+On Chrome and Edge since December 25, 2026.
 
 - Choose a place, such as Pictures, and the extension makes a Grok Archive folder there.
 - Rename the folder, and syncs go on in it. Delete it, and the extension asks whether to make it again.
