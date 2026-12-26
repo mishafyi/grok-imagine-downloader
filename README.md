@@ -12,9 +12,9 @@ manual, sample files and [changelog](CHANGELOG.md), not its source code.
 
 1. Add the extension from the [Chrome Web Store](https://chromewebstore.google.com/detail/kcmgplmikkcmdekjkfdhkhdkenbhhdmm)
    or [Edge Add-ons](https://microsoftedge.microsoft.com/addons/detail/aefdhhgeppokjkapanjfnegjkoiebhgk).
-2. Open it from the toolbar and choose a folder on your computer.
-3. Start the sync. The first time, your browser asks for access to grok.com and its two file servers, so the extension can
-   read your library.
+2. Open it from the toolbar, press Save my Grok library and choose a place on your computer, such as Pictures. The extension makes a
+   Grok Archive folder there.
+3. Your browser asks once for access to grok.com and its two file servers, so the extension can read your library. Then it starts.
 4. Leave the tab open until it's done. The newest arrive first, then the older ones, even those you can't scroll back to.
 
 You get the HD version wherever Grok has one, plus the last frame and the images a video was made from. The prompt is saved
@@ -45,7 +45,8 @@ one download with everything in your account.
 
 ## Where the files go
 
-Into the folder you chose. Nothing is uploaded: the files go straight from Grok to your computer.
+Into a Grok Archive folder in the place you chose. Nothing is uploaded: the files go straight from Grok to your computer. You can
+rename the folder, and the extension finds it again.
 
 ```text
 Grok Archive/
@@ -85,7 +86,7 @@ No. It remembers what's already in your folder, so you get no duplicates and no 
 
 ### Is anything uploaded?
 
-No. Your images, videos and chats go straight from Grok to the folder you choose. There's no server of ours in between and no
+No. Your images, videos and chats go straight from Grok to your computer. There's no server of ours in between and no
 account to make. Details are in the [privacy policy](https://grokexport.myclaudeapp.com/privacy/).
 
 ### Why does it say I'm not signed in?

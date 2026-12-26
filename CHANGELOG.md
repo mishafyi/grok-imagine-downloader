@@ -2,9 +2,17 @@
 
 What's new in each published version of [Grok Imagine Downloader](README.md), newest first.
 
-## 0.9.2
+## 0.9.3
 
 On Chrome since December 25, 2026.
+
+- Choose a place, such as Pictures, and the extension makes a Grok Archive folder there.
+- Rename the folder, and syncs go on in it. Delete it, and the extension asks whether to make it again.
+- A folder that was made again also gets back the chats you had saved.
+
+## 0.9.2
+
+On Chrome and Edge since December 25, 2026.
 
 - Pro now costs $9.99, still paid once. The 3-day trial is gone.
 
