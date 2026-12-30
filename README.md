@@ -12,8 +12,8 @@ manual, sample files and [changelog](CHANGELOG.md), not its source code.
 
 1. Add the extension from the [Chrome Web Store](https://chromewebstore.google.com/detail/kcmgplmikkcmdekjkfdhkhdkenbhhdmm)
    or [Edge Add-ons](https://microsoftedge.microsoft.com/addons/detail/aefdhhgeppokjkapanjfnegjkoiebhgk).
-2. Open it from the toolbar, press Save my Grok library and choose a place on your computer, such as Pictures. The extension makes a
-   Grok Archive folder there.
+2. Its page opens by itself; later you open it from the toolbar. Press Save my Grok library and choose a place on your computer, such
+   as Pictures. The extension makes a Grok Archive folder there.
 3. Your browser asks once for access to grok.com and its two file servers, so the extension can read your library. Then it starts.
 4. Leave the tab open until it's done. The newest arrive first, then the older ones, even those you can't scroll back to.
 

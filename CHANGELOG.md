@@ -2,6 +2,28 @@
 
 What's new in each published version of [Grok Imagine Downloader](README.md), newest first.
 
+## 0.9.7
+
+On Chrome and Edge since December 27, 2026.
+
+- Saved chats have readable dates, such as Dec 21, 2026, 10:32 PM.
+- The number of new items on the icon stays right when a sync ends during the daily look.
+
+## 0.9.6
+
+On Edge since December 26, 2026. Chrome got it with 0.9.7.
+
+- When Grok refuses a request, the extension shows Grok's own words and what helps.
+- A file that Windows holds back is tried five times.
+- The first page fits a small laptop, and says on a Chromebook which folder works.
+
+## 0.9.5
+
+On Edge since December 26, 2026. Chrome got it with 0.9.7.
+
+- The extension's page opens by itself after an install.
+- A long account name no longer hides "Signed in".
+
 ## 0.9.4
 
 On Chrome and Edge since December 25, 2026.

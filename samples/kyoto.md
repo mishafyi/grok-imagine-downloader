@@ -1,7 +1,7 @@
 ---
 title: Trip ideas for Kyoto in spring
-created: 2026-12-22T06:32:07.569Z
-updated: 2026-12-22T06:32:07.569Z
+created: 2026-12-21T22:32:07
+updated: 2026-12-21T22:32:07
 source: https://grok.com/c/c0
 tags:
   - grok-chat
@@ -9,15 +9,15 @@ tags:
 
 # Trip ideas for Kyoto in spring
 
-Created 2026-12-22T06:32:07.569Z · Updated 2026-12-22T06:32:07.569Z · https://grok.com/c/c0
+Created Dec 21, 2026, 10:32 PM · Updated Dec 21, 2026, 10:32 PM · https://grok.com/c/c0
 
 ## You
-2026-12-22T06:32:07.569Z
+Dec 21, 2026, 10:32 PM
 
 I have four days in Kyoto in early April. What should I not miss?
 
 ## Grok
-2026-12-22T06:32:07.569Z
+Dec 21, 2026, 10:32 PM
 
 Early April is peak cherry blossom.
 
