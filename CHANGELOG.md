@@ -2,6 +2,15 @@
 
 What's new in each published version of [Grok Imagine Downloader](README.md), newest first.
 
+## 0.9.8
+
+On Chrome since December 29, 2026, and with Edge for review.
+
+- When Grok first wants to check that you're not a robot, open grok.com and pass it there: the sync then goes on through that tab.
+- Pictures held back by that check are tried again.
+- A clearer first page: choose a folder, allow Grok, and it starts.
+- The time left counts the prompts too.
+
 ## 0.9.7
 
 On Chrome and Edge since December 27, 2026.
