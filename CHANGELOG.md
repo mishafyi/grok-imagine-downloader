@@ -2,6 +2,18 @@
 
 What's new in each published version of [Grok Imagine Downloader](README.md), newest first.
 
+## 0.9.10
+
+On Chrome since January 1, 2027.
+
+- The question for a rating is a card in the middle of the page now. It comes after the second sync that worked, from the next day on, and at most twice, a month apart.
+
+## 0.9.9
+
+On Chrome since December 30, 2026.
+
+- After you remove the extension, the short form that asks why comes in eight more languages. Both questions are optional.
+
 ## 0.9.8
 
 On Chrome since December 29, 2026, and with Edge for review.
