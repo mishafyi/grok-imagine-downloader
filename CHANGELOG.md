@@ -2,6 +2,12 @@
 
 What's new in each published version of [Grok Imagine Downloader](README.md), newest first.
 
+## 0.9.11
+
+On Chrome since January 2, 2027.
+
+- It speaks Russian too, which makes 14 languages.
+
 ## 0.9.10
 
 On Chrome since January 1, 2027.
